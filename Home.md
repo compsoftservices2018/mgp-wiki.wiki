@@ -1,4 +1,5 @@
 Welcome to the mgp-wiki wiki!
 
 
-[Install new certificate](/InstallCert.md)
+[Install new certificate]
+[Test](InstallCert)
