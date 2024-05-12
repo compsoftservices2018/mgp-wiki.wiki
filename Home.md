@@ -1,4 +1,4 @@
 Welcome to the mgp-wiki wiki!
 
 
-[Install new certificate](InstallCert)
+[Install new certificate](/Folder2/test)
